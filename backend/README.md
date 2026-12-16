@@ -1,11 +1,11 @@
 # 🎯 Careerly - AI Career Roadmap Builder Backend
 
-A powerful AI-driven backend system that generates personalized career roadmaps using multiple AI models through OpenRouter API. Built with Node.js, Express, MongoDB, and integrated with Anthropic Claude, Google Gemini, and Perplexity AI.
+A powerful AI-driven backend system that generates personalized career roadmaps using multiple AI models through OpenRouter API. Built with Node.js, Express, MongoDB, and integrated with Claude 3.5 Sonnet, Gemini 1.5 Pro and Llama 3.1 Sonar (Perplexity) via OpenRouter.
 
 ## ✨ Features
 
 ### Core Features
-- 🤖 **Multi-Model AI Integration** - Aggregates responses from Claude, Gemini, and Perplexity
+- 🤖 **Multi-Model AI Integration** - Aggregates responses from Claude 3.5 Sonnet, Gemini 1.5 Pro and Llama 3.1 Sonar (Perplexity)
 - 📊 **Smart Skill Merging** - Combines AI outputs using similarity algorithms
 - 📅 **Intelligent Scheduling** - Automatically distributes learning hours across weeks
 - 📈 **Progress Tracking** - Track skill completion and learning hours
@@ -357,7 +357,7 @@ Greedy algorithm that:
 - **Database**: MongoDB with Mongoose ODM
 - **Authentication**: JWT + Bcrypt
 - **Validation**: Joi
-- **AI API**: OpenRouter (Claude, Gemini, Perplexity)
+- **AI API**: OpenRouter (Claude 3.5 Sonnet, Gemini 1.5 Pro, Llama 3.1 Sonar (Perplexity))
 - **Video API**: YouTube Data API v3
 - **File Handling**: Express-fileupload, PDF-parse
 - **Security**: Helmet.js
@@ -396,14 +396,14 @@ Greedy algorithm that:
 - [ ] Redis caching for roadmaps and resumes
 - [ ] WebSocket support for real-time updates
 - [ ] Email notifications for roadmap milestones
-- [ ] PDF export of roadmaps and resumes
+
 - [ ] Resume templates and themes
 - [ ] Social sharing features
 - [ ] Admin dashboard
 - [ ] Analytics and insights dashboard
 - [ ] Collaborative roadmaps
 - [ ] Integration with job boards
-- [ ] Skill assessment quizzes
+
 - [ ] Certificate generation
 - [ ] Mobile app API optimization
 - [ ] Advanced AI filtering and personalization
